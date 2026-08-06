@@ -1,0 +1,16 @@
+{
+  "name": "ibc-bridge-deploy",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "deploy:evm": "tsx deployEVM.ts"
+  },
+  "dependencies": {
+    "ethers": "^6.13.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4"
+  }
+}

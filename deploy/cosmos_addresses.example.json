@@ -1,0 +1,8 @@
+{
+  "chainId": "mychain",
+  "avalanche_lc_code_id": 1,
+  "cosmos_receiver_code_id": 2,
+  "AvalancheLC": "cosmos14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s4hmalr",
+  "CosmosReceiver": "cosmos1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqez7la9",
+  "token_denom": "uatom"
+}

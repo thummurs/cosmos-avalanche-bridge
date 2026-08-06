@@ -1,0 +1,10 @@
+{
+  "network": "fuji",
+  "chainId": 43113,
+  "deployer": "0xREPLACE_WITH_DEPLOYER_ADDRESS",
+  "TendermintLC": "0xREPLACE_AFTER_DEPLOY",
+  "IBCToken": "0xREPLACE_AFTER_DEPLOY",
+  "Bridge": "0xREPLACE_AFTER_DEPLOY",
+  "initHeight": 0,
+  "initTimestamp": 0
+}
