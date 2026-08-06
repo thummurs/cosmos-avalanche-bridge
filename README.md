@@ -59,10 +59,16 @@ The relayer runs four parallel loops: one for each direction × header/packet.
 
 * macOS or Linux
 * Node.js 20+
-* Rust 1.81 (pinned via `rust-toolchain.toml`)
-* [`wasmd`](https://github.com/CosmWasm/wasmd) v0.53.2
-* [Foundry](https://book.getfoundry.sh/) (for Solidity deployment)
-* A funded Fuji testnet wallet (get test AVAX from the [Avalanche faucet](https://faucet.avax.network))
+* Rust 1.81 with `wasm32-unknown-unknown` target:
+
+```bash
+  rustup target add wasm32-unknown-unknown
+```
+
+* [Foundry](https://book.getfoundry.sh/) (for Solidity)
+* [`wasmd`](https://github.com/CosmWasm/wasmd) **v0.53.2** (newer versions have breaking changes)
+* `jq` (`brew install jq` on macOS)
+* A funded Fuji testnet wallet ([faucet](https://faucet.avax.network))
 
 ### Setup
 
